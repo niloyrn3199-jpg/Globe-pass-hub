@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 50" fill="none">
+  <rect width="150" height="50" rx="5" fill="#f0fdf4"/>
+  <rect x="2" y="2" width="146" height="46" rx="4" fill="#ffffff" stroke="#22c55e" stroke-width="1"/>
+  <rect x="15" y="18" width="16" height="14" rx="2" fill="#22c55e"/>
+  <path d="M18 18V14C18 11 21 8 25 8C29 8 32 11 32 14V18" stroke="#22c55e" stroke-width="2" fill="none"/>
+  <circle cx="23" cy="25" r="2" fill="#ffffff"/>
+  <text x="40" y="22" font-family="Arial" font-size="10" font-weight="bold" fill="#166534">SECURE</text>
+  <text x="40" y="35" font-family="Arial" font-size="10" fill="#22c55e">PAYMENT</text>
+  <rect x="100" y="15" width="20" height="14" rx="2" fill="#1e40af"/>
+  <rect x="125" y="15" width="20" height="14" rx="2" fill="#dc2626"/>
+  <rect x="112" y="22" width="20" height="14" rx="2" fill="#f59e0b"/>
+</svg>

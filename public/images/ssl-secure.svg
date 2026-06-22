@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 60" fill="none">
+  <rect width="150" height="60" rx="5" fill="#eff6ff"/>
+  <rect x="2" y="2" width="146" height="56" rx="4" fill="#ffffff" stroke="#3b82f6" stroke-width="1"/>
+  <path d="M25 15 L40 10 L55 15 V35 C55 42 40 50 40 50 C40 50 25 42 25 35 V15Z" fill="#3b82f6"/>
+  <path d="M33 30 L38 35 L48 25" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="65" y="28" font-family="Arial" font-size="14" font-weight="bold" fill="#1e40af">SSL</text>
+  <text x="65" y="45" font-family="Arial" font-size="9" fill="#3b82f6">SECURE CONNECTION</text>
+</svg>
